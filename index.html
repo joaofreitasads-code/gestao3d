@@ -35,6 +35,12 @@ section{padding:90px 0;position:relative}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none}.logo b{font-size:19px;font-weight:900;letter-spacing:-.02em}.logo b span{color:#5b9bff}
 .top .btn{padding:10px 18px;font-size:13.5px;border-radius:12px}
+.espere{background:linear-gradient(90deg,#ffb800,#ffd666,#ffb800);color:#1a1200;text-align:center;padding:14px 16px;font-weight:900;font-size:clamp(15px,2vw,19px);letter-spacing:-.01em;line-height:1.3}.espere b{display:inline-block;background:#1a1200;color:#ffd666;padding:2px 10px;border-radius:8px;margin-right:8px;letter-spacing:.06em}
+.hero h1 .k2{display:block;font-size:.5em;color:#ffc53d;letter-spacing:-.01em;margin-bottom:10px}
+.maxs{display:grid;grid-template-columns:1.5fr 1fr;gap:36px;align-items:center}
+.maxs .video{max-width:none;margin:0}
+.mx ul{list-style:none;display:grid;gap:12px;margin-top:20px}.mx li{display:flex;gap:12px;align-items:flex-start;font-size:16px}.mx li svg{color:var(--gold);flex:none;margin-top:2px}.mx li small{display:block;color:var(--muted);font-size:14px}
+.b24{display:inline-flex;align-items:center;gap:8px;background:rgba(34,197,94,.12);border:1px solid rgba(34,197,94,.35);color:#86efac;font-weight:800;font-size:13px;padding:6px 12px;border-radius:99px;margin-bottom:14px}.b24 i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 10px #22c55e}
 .hero{padding:60px 0 80px;text-align:center;background:radial-gradient(900px 520px at 50% -8%,rgba(29,92,255,.35),transparent 60%),radial-gradient(rgba(140,180,255,.06) 1px,transparent 1px) 0 0/26px 26px}
 .hero h1{font-size:clamp(34px,5.8vw,64px);margin:22px auto 20px;max-width:1000px;font-weight:900}
 .hero p.lead{font-size:clamp(17px,2.2vw,21px);color:#c7d4f2;max-width:800px;margin:0 auto 36px}
@@ -118,7 +124,7 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
 @media(max-width:860px){
  section{padding:64px 0}.hero{padding:40px 0 56px}
  .feat,.feat:nth-child(even){grid-template-columns:1fr;gap:22px;padding:20px}.feat:nth-child(even) .txt{order:0}
- .dores,.ad,.duo,.pq,.mini{grid-template-columns:1fr}
+ .dores,.ad,.duo,.pq,.mini,.maxs{grid-template-columns:1fr}
  .conta{grid-template-columns:1fr}.vs{text-align:center}
  .gar{flex-direction:column;text-align:center;padding:26px 20px}
  .oferta>div{padding:32px 20px}.preco b{font-size:66px}
@@ -147,6 +153,7 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
  <a class="btn ck" href="#oferta">Quero saber meu lucro real</a>
 </div></header>
 
+<div class="espere"><b>ESPERE!</b>Uma oportunidade única de você acelerar seus resultados e economizar tempo</div>
 <section class="hero"><div class="wrap">
  <span class="tag">Para quem vende impressão 3D</span>
  <h1>Você sabe quanto <span class="g">lucra de verdade</span> com cada peça que imprime?</h1>
@@ -156,7 +163,7 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
   <button class="som" id="som"><svg class="ic" style="width:18px;height:18px"><use href="#vol"/></svg>Clique para ouvir</button>
  </div>
  <div class="cta"><a class="btn pulse ck" href="#oferta">Quero o Gestão Financeira 3D <svg class="ic"><use href="#arrow"/></svg></a><small>Pagamento único · Acesso imediato · Garantia de 7 dias</small></div>
- <div class="selos"><span><svg class="ic"><use href="#ok"/></svg>Funciona no navegador</span><span><svg class="ic"><use href="#ok"/></svg>Computador e celular</span><span><svg class="ic"><use href="#ok"/></svg>Shopee, Mercado Livre e venda direta</span><span><svg class="ic"><use href="#ok"/></svg>Guia passo a passo incluso</span></div>
+ <div class="selos"><span><svg class="ic"><use href="#ok"/></svg>Funciona no navegador</span><span><svg class="ic"><use href="#ok"/></svg>Computador e celular</span><span><svg class="ic"><use href="#ok"/></svg>Shopee, Mercado Livre e venda direta</span><span><svg class="ic"><use href="#ok"/></svg>Assistente Max 24 horas</span><span><svg class="ic"><use href="#ok"/></svg>Guia passo a passo incluso</span></div>
 </div></section>
 
 <section class="alt"><div class="wrap">
@@ -216,11 +223,32 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
  <div class="cta"><a class="btn ck" href="#oferta">Quero organizar minhas finanças <svg class="ic"><use href="#arrow"/></svg></a></div>
 </div></section>
 
+<section class="alt" id="max"><div class="wrap">
+ <h2>Conheça o <span class="g">Max</span>, seu assistente 24 horas</h2>
+ <p class="sub">Ele mora dentro do Gestão Financeira 3D e responde na hora, de dia ou de madrugada, usando os números do seu próprio negócio.</p>
+ <div class="maxs">
+  <div class="video rv"><video id="maxv" src="max.mp4" poster="max-capa.jpg" muted loop playsinline preload="metadata"></video></div>
+  <div class="mx rv"><span class="b24"><i></i>Online 24 horas por dia</span><h3 style="font-size:26px">Pergunte como se fosse para um amigo</h3>
+   <ul>
+    <li><svg class="ic"><use href="#ok"/></svg><div>"Quanto cobro numa peça de 120 g e 7h30?"<small>Ele faz a conta com material, energia, desgaste, falhas e taxas.</small></div></li>
+    <li><svg class="ic"><use href="#ok"/></svg><div>"Quanto eu lucrei esse mês?"<small>Faturamento, custos, despesas e lucro líquido na hora.</small></div></li>
+    <li><svg class="ic"><use href="#ok"/></svg><div>"Como está minha meta?"<small>Quanto falta e quanto vender por dia para bater.</small></div></li>
+    <li><svg class="ic"><use href="#ok"/></svg><div>"Meu filamento está acabando?"<small>Avisa quais rolos estão no fim.</small></div></li>
+    <li><svg class="ic"><use href="#ok"/></svg><div>"Me dá uma dica para vender mais"<small>Dicas com base nos seus produtos campeões.</small></div></li>
+   </ul></div>
+ </div>
+ <div class="cta"><a class="btn ck" href="#oferta">Quero o Max no meu negócio <svg class="ic"><use href="#arrow"/></svg></a></div>
+</div></section>
+
 <section><div class="wrap">
  <div class="duo">
-  <div class="box rv"><span class="tag">Tire dúvidas na hora</span><h3 style="margin-top:14px">Conheça o Max, seu assistente</h3><p>Pergunte em português, dentro do app. O Max explica como usar cada tela, calcula o preço de uma peça e mostra como está a sua meta.</p>
-   <div class="chat"><div class="msg u">Quanto cobrar numa peça de 80g e 5h?</div><div class="msg m">Com os seus custos, o custo real é <b>R$ 19,33</b> e o preço sugerido é <b>R$ 60,42</b>, com lucro de R$ 30,21 por peça.</div><div class="msg u">Como está minha meta?</div><div class="msg m">Você está em <b>61%</b> da meta do mês. Faltam cerca de <b>R$ 131 por dia</b> para chegar lá.</div></div>
-   <p style="font-size:12.5px;margin-top:12px">Conversa ilustrativa. Os valores dependem dos dados que você cadastrar.</p></div>
+  <div class="box rv"><span class="tag">Sem complicação</span><h3 style="margin-top:14px">Pronto para usar no mesmo dia</h3><p>Nada de planilha para montar. O app vem com um passo a passo na primeira tela, um guia ilustrado e o Max para tirar qualquer dúvida sobre como usar.</p>
+   <div class="chaps" style="display:grid;gap:8px;margin-top:20px">
+    <div class="msg m" style="max-width:none"><b>1.</b> Configure sua impressora e a tarifa de energia</div>
+    <div class="msg m" style="max-width:none"><b>2.</b> Cadastre seus filamentos</div>
+    <div class="msg m" style="max-width:none"><b>3.</b> Calcule o preço das suas peças</div>
+    <div class="msg m" style="max-width:none"><b>4.</b> Registre as vendas e acompanhe o lucro</div>
+   </div></div>
   <div class="box rv"><span class="tag">No bolso</span><h3 style="margin-top:14px">Funciona no celular</h3><p>Registre uma venda ou calcule um preço de onde estiver. Também funciona no computador, direto no navegador, sem instalar nada.</p>
    <div class="phones"><img src="img/m-dashboard.jpg" alt="Dashboard no celular" loading="lazy"><img src="img/m-calculadora.jpg" alt="Calculadora no celular" loading="lazy"></div></div>
  </div>
@@ -266,7 +294,7 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
    <li><svg class="ic"><use href="#ok"/></svg><div>Controle de vendas e despesas<small>Por canal e por categoria, com exportação em CSV</small></div></li>
    <li><svg class="ic"><use href="#ok"/></svg><div>Estoque de filamento<small>Baixa automática e aviso de estoque baixo</small></div></li>
    <li><svg class="ic"><use href="#ok"/></svg><div>Metas e relatórios<small>Projeção do mês, produtos campeões e canais</small></div></li>
-   <li><svg class="ic"><use href="#ok"/></svg><div>Assistente Max<small>Tira dúvidas e calcula preços dentro do app</small></div></li>
+   <li><svg class="ic"><use href="#ok"/></svg><div>Assistente Max, 24 horas por dia<small>Calcula preços, mostra lucro, metas e estoque e tira dúvidas</small></div></li>
    <li><svg class="ic"><use href="#ok"/></svg><div>Guia ilustrado passo a passo<small>Para começar a usar no mesmo dia</small></div></li>
   </ul>
   <div class="preco"><small>Tudo isso por</small><b><sup>R$</sup><span class="pv">47</span></b></div>
@@ -289,6 +317,7 @@ footer{padding:34px 0 110px;text-align:center;color:#6b7ba3;font-size:13px;borde
   <details><summary>Serve para a minha impressora?</summary><p>Sim. Você informa a potência e o valor da sua impressora, FDM ou resina, e a calculadora usa esses dados.</p></details>
   <details><summary>Funciona para quem vende na Shopee e no Mercado Livre?</summary><p>Sim. Você define a taxa de cada marketplace e a calculadora já inclui no preço. Também serve para venda direta, sem taxa.</p></details>
   <details><summary>Onde ficam os meus dados?</summary><p>Ficam salvos no próprio aparelho, no navegador. Em Configurações há um botão de backup para guardar uma cópia.</p></details>
+  <details><summary>O Max precisa de internet ou tem custo extra?</summary><p>Não tem custo extra: o Max já vem no app e responde na hora, a qualquer hora. Ele responde sobre preço, lucro, metas, estoque, despesas e como usar cada tela, com base nos dados que você cadastrou.</p></details>
   <details><summary>Eu não entendo de finanças. Vou conseguir usar?</summary><p>Sim. O app vem com um guia ilustrado, um passo a passo na primeira tela e o assistente Max para tirar dúvidas.</p></details>
   <details><summary>Como recebo o acesso?</summary><p>Logo depois da confirmação do pagamento, você recebe o acesso no e-mail usado na compra.</p></details>
   <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso dentro do prazo e recebe todo o valor de volta.</p></details>
@@ -317,6 +346,7 @@ document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 const st=document.getElementById('sticky'),hero=document.querySelector('.hero'),of=document.getElementById('oferta');
 addEventListener('scroll',()=>{const h=hero.getBoundingClientRect().bottom<0;const r=of.getBoundingClientRect();st.classList.toggle('on',h&&!(r.top<innerHeight&&r.bottom>0))},{passive:true});
 const v=document.getElementById('demo'),som=document.getElementById('som');v.play&&v.play().catch(()=>{});
+const mv=document.getElementById('maxv');new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)mv.play().catch(()=>{});else mv.pause()}),{threshold:.35}).observe(mv);
 som.onclick=()=>{v.muted=false;v.loop=false;v.currentTime=0;v.controls=true;v.play();som.remove()};
 </script>
 </body>
